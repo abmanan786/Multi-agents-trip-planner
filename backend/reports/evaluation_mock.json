@@ -1,0 +1,386 @@
+{
+  "data_kind": "measured",
+  "generated_at": "2026-12-25T16:31:41.551744Z",
+  "mode": "mock",
+  "model": null,
+  "baseline_name": "Single-pass rules (no AI)",
+  "notes": [
+    "All numbers were measured in this run; nothing is estimated or typed by hand.",
+    "Travel data is sample data, so the results describe the system, not real travel prices.",
+    "MOCK MODE: no AI model was used. This run shows only the effect of the budget optimisation loop. It is NOT the single-AI-prompt comparison; run live mode for that."
+  ],
+  "multi_agent": {
+    "plans": 12,
+    "produced": 12,
+    "budget_success_rate": 0.917,
+    "budget_success_rate_possible_trips": 1.0,
+    "completeness": 1.0,
+    "interest_match": 0.969,
+    "selection_validity": 1.0,
+    "time_consistency": 1.0,
+    "average_seconds": 0.002,
+    "plans_using_fallback": 0
+  },
+  "baseline": {
+    "plans": 12,
+    "produced": 12,
+    "budget_success_rate": 0.583,
+    "budget_success_rate_possible_trips": 0.636,
+    "completeness": 1.0,
+    "interest_match": 0.983,
+    "selection_validity": 1.0,
+    "time_consistency": 1.0,
+    "average_seconds": 0.001,
+    "plans_using_fallback": 0
+  },
+  "cases": [
+    {
+      "trip_id": "low_budget",
+      "label": "Low-budget trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 22155.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.005,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 22155.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.0,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "medium_budget",
+      "label": "Medium-budget trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 74970.0,
+        "completeness": 1.0,
+        "interest_match": 0.8,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.002,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 95970.0,
+        "completeness": 1.0,
+        "interest_match": 0.8,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "high_budget",
+      "label": "High-budget trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 351960.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.003,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 351960.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "family",
+      "label": "Family trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 49035.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.002,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 67935.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "adventure",
+      "label": "Adventure trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 88095.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 88095.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.0,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "nature",
+      "label": "Nature trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 66990.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 66990.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_short_lahore",
+      "label": "Shortest supported trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 12915.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 12915.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.0,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_long_islamabad",
+      "label": "Longest supported trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 153825.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.003,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 153825.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_large_group",
+      "label": "Largest supported group",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 245175.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 245175.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.0,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_tight_hunza",
+      "label": "Tight but possible budget",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 65100.0,
+        "completeness": 1.0,
+        "interest_match": 0.8333333333333334,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.002,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 246330.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_far_skardu",
+      "label": "Long-distance trip",
+      "budget_is_possible": true,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": true,
+        "total_cost": 206535.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.002,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 423885.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    },
+    {
+      "trip_id": "eval_impossible_skardu",
+      "label": "Impossible budget (honest failure expected)",
+      "budget_is_possible": false,
+      "multi_agent": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 81165.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.003,
+        "used_fallback": false,
+        "error": null
+      },
+      "baseline": {
+        "produced": true,
+        "within_budget": false,
+        "total_cost": 195720.0,
+        "completeness": 1.0,
+        "interest_match": 1.0,
+        "selection_validity": 1.0,
+        "time_consistency": 1.0,
+        "generation_seconds": 0.001,
+        "used_fallback": false,
+        "error": null
+      }
+    }
+  ]
+}

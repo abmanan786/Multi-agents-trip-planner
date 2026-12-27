@@ -1,0 +1,772 @@
+[
+  {
+    "destination_id": "hunza",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 1,
+        "snow_possible": true
+      },
+      "2": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 2,
+        "snow_possible": true
+      },
+      "3": {
+        "condition": "Cold and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Cold and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "12": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 1,
+        "snow_possible": true
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Many hotels and passes run limited services; carry heavy clothing."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Blossom season with cool evenings."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Warm days, cool nights."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Mostly dry, but landslides can delay road travel."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Clear skies and autumn colours."
+      }
+    ]
+  },
+  {
+    "destination_id": "skardu",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 2,
+        "snow_possible": true
+      },
+      "2": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 2,
+        "snow_possible": true
+      },
+      "3": {
+        "condition": "Cold and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 3,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 1,
+        "snow_possible": true
+      },
+      "12": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 2,
+        "snow_possible": true
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Freezing nights and possible flight delays."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Cool and windy."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Sunny and warm in the day."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Mostly dry; roads can be affected by landslides."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Clear and cool."
+      }
+    ]
+  },
+  {
+    "destination_id": "swat",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 8,
+        "snow_possible": true
+      },
+      "2": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 11,
+        "snow_possible": false
+      },
+      "3": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 15,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 10,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 13,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 12,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Mild with some showers",
+        "rainy_days": 7,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "12": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Snow in the upper valley."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Rainy and green."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Warm days near Mingora, cooler uphill."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Showers are common; avoid riverbanks after rain."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Dry and comfortable."
+      }
+    ]
+  },
+  {
+    "destination_id": "naran",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 11,
+        "snow_possible": true
+      },
+      "2": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 14,
+        "snow_possible": true
+      },
+      "3": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 15,
+        "snow_possible": true
+      },
+      "4": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 11,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Mild with some showers",
+        "rainy_days": 8,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 12,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 11,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 4,
+        "snow_possible": true
+      },
+      "12": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 7,
+        "snow_possible": true
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "The road is usually closed by snow."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Snow is still melting; access is uncertain."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Main tourist season starts."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Busy season with showers and landslide risk."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Quiet and cold at night."
+      }
+    ]
+  },
+  {
+    "destination_id": "murree",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Snow possible, very cold",
+        "rainy_days": 10,
+        "snow_possible": true
+      },
+      "2": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 12,
+        "snow_possible": false
+      },
+      "3": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 14,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 11,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Mild with some showers",
+        "rainy_days": 8,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 10,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 20,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 20,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 14,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "12": {
+        "condition": "Cold and mostly clear",
+        "rainy_days": 6,
+        "snow_possible": false
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Snowfall attracts large crowds; check road advisories."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Cool with showers."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Pleasant escape from the heat."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Heavy rain and fog."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Clear and cool."
+      }
+    ]
+  },
+  {
+    "destination_id": "lahore",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "2": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "3": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Hot",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Hot",
+        "rainy_days": 5,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 12,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 11,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Hot",
+        "rainy_days": 7,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 1,
+        "snow_possible": false
+      },
+      "12": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Mild days; morning fog can delay travel."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Warm and pleasant."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Very hot; avoid midday sightseeing."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Hot, humid with heavy showers."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Warm, then pleasant from October."
+      }
+    ]
+  },
+  {
+    "destination_id": "islamabad",
+    "data_type": "estimated_monthly_sample",
+    "months": {
+      "1": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "2": {
+        "condition": "Mild with some showers",
+        "rainy_days": 8,
+        "snow_possible": false
+      },
+      "3": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 9,
+        "snow_possible": false
+      },
+      "4": {
+        "condition": "Mild with some showers",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "5": {
+        "condition": "Hot",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "6": {
+        "condition": "Hot",
+        "rainy_days": 6,
+        "snow_possible": false
+      },
+      "7": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 19,
+        "snow_possible": false
+      },
+      "8": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 20,
+        "snow_possible": false
+      },
+      "9": {
+        "condition": "Frequent rain showers",
+        "rainy_days": 10,
+        "snow_possible": false
+      },
+      "10": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      },
+      "11": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 2,
+        "snow_possible": false
+      },
+      "12": {
+        "condition": "Pleasant and mostly clear",
+        "rainy_days": 4,
+        "snow_possible": false
+      }
+    },
+    "seasons": [
+      {
+        "season": "winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "note": "Cool days and cold nights."
+      },
+      {
+        "season": "spring",
+        "months": [
+          3,
+          4
+        ],
+        "note": "Pleasant with showers."
+      },
+      {
+        "season": "summer",
+        "months": [
+          5,
+          6
+        ],
+        "note": "Hot afternoons."
+      },
+      {
+        "season": "monsoon",
+        "months": [
+          7,
+          8
+        ],
+        "note": "Heavy monsoon rain."
+      },
+      {
+        "season": "autumn",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "note": "Dry and pleasant."
+      }
+    ]
+  }
+]

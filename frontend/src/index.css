@@ -1,0 +1,133 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------------------------------------------------------------- tokens
+   Every color of the app is defined here once. Components use names such as
+   bg-card or text-primary, so light and dark mode need no extra code. */
+:root {
+  --background: #f8fafc;
+  --card: #ffffff;
+  --foreground: #0f172a;
+  --muted: #eef3f6;
+  --muted-foreground: #51607a;
+  --border: #dbe3ea;
+  --primary: #0d9488;
+  --primary-foreground: #ffffff;
+  /* Small colored text needs a darker tone than fills to stay readable. */
+  --primary-text: #0f766e;
+  --indigo: #6366f1;
+  --amber: #f59e0b;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --indigo-text: #4f46e5;
+  --amber-text: #92500a;
+  --success-text: #15703a;
+  --danger-text: #b91c1c;
+  --agent-coordinator: #6366f1;
+  --agent-transport: #0ea5e9;
+  --agent-activities: #10b981;
+  --agent-weather: #f59e0b;
+  --agent-budget: #f43f5e;
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.05), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  /* landscape illustration */
+  --sky-top: #cfe9f3;
+  --sky-low: #f8fafc;
+  --ridge-far: #b5d3dd;
+  --ridge-mid: #7fb3b8;
+  --ridge-near: #2f8a85;
+  --ground: #14665f;
+  --snow: #ffffff;
+  --road: #f8fafc;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #0b1220;
+  --card: #111a2e;
+  --foreground: #e5e7eb;
+  --muted: #18233b;
+  --muted-foreground: #9fb0c8;
+  --border: #243250;
+  --primary: #2dd4bf;
+  --primary-foreground: #062a27;
+  --primary-text: #2dd4bf;
+  --indigo-text: #a5b4fc;
+  --amber-text: #fbbf24;
+  --success-text: #4ade80;
+  --danger-text: #fca5a5;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 28px -16px rgb(0 0 0 / 0.6);
+  --sky-top: #0b1220;
+  --sky-low: #16294a;
+  --ridge-far: #1d3557;
+  --ridge-mid: #17404f;
+  --ridge-near: #10504f;
+  --ground: #0a3532;
+  --snow: #cfe3ee;
+  --road: #cbd5e1;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-text: var(--primary-text);
+  --color-indigo: var(--indigo);
+  --color-indigo-text: var(--indigo-text);
+  --color-amber: var(--amber);
+  --color-amber-text: var(--amber-text);
+  --color-success: var(--success);
+  --color-success-text: var(--success-text);
+  --color-danger: var(--danger);
+  --color-danger-text: var(--danger-text);
+  --font-sans: 'Inter', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
+  --radius-card: 1rem;
+  --shadow-card: var(--shadow);
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-background font-sans text-foreground antialiased; min-width: 320px; }
+  h1, h2, h3, h4 { @apply font-display text-balance; letter-spacing: -0.02em; }
+  p, li { text-wrap: pretty; }
+  button:not(:disabled), [role='button'] { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* ---------------------------------------------------------------- map */
+.leaflet-container { font-family: var(--font-sans); background: var(--muted); z-index: 0; }
+.dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9); }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--card); color: var(--foreground); }
+.dark .leaflet-bar a { background: var(--card); color: var(--foreground); border-color: var(--border); }
+.dark .leaflet-control-attribution { background: rgb(17 26 46 / 0.85); color: var(--muted-foreground); }
+.dark .leaflet-control-attribution a { color: var(--primary); }
+
+/* ---------------------------------------------------------------- print
+   Only PrintReport is visible on paper; everything else has print:hidden.
+   Dark-mode users still get a white page. */
+@media print {
+  @page { size: A4; margin: 14mm 13mm; }
+  :root, .dark {
+    --background: #ffffff; --card: #ffffff; --foreground: #0f172a; --muted: #f1f5f9;
+    --muted-foreground: #475569; --border: #cbd5e1; --primary: #0d9488; --primary-text: #0f766e;
+    --success-text: #15703a; --danger-text: #b91c1c;
+    color-scheme: light;
+  }
+  html, body { background: #ffffff; font-size: 10.5pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .print-keep { break-inside: avoid; }
+  .print-heading { break-after: avoid; }
+  a { text-decoration: none; }
+}

@@ -1,0 +1,23 @@
+[
+  {"id": "htl_hunza_budget", "destination_id": "hunza", "name": "Silver Poplar Guest House (Fictional)", "tier": "budget", "price_per_night": 3500, "rating": 3.9, "latitude": 36.3207, "longitude": 74.647},
+  {"id": "htl_hunza_standard", "destination_id": "hunza", "name": "Apricot Terrace Hotel (Fictional)", "tier": "standard", "price_per_night": 8500, "rating": 4.3, "latitude": 36.3137, "longitude": 74.655},
+  {"id": "htl_hunza_luxury", "destination_id": "hunza", "name": "Ultar Crown Resort (Fictional)", "tier": "luxury", "price_per_night": 22000, "rating": 4.7, "latitude": 36.3227, "longitude": 74.654},
+  {"id": "htl_skardu_budget", "destination_id": "skardu", "name": "Cold Desert Guest House (Fictional)", "tier": "budget", "price_per_night": 3500, "rating": 3.8, "latitude": 35.3011, "longitude": 75.6303},
+  {"id": "htl_skardu_standard", "destination_id": "skardu", "name": "Indus Bend Hotel (Fictional)", "tier": "standard", "price_per_night": 9000, "rating": 4.2, "latitude": 35.2941, "longitude": 75.6383},
+  {"id": "htl_skardu_luxury", "destination_id": "skardu", "name": "Karakoram Pearl Resort (Fictional)", "tier": "luxury", "price_per_night": 24000, "rating": 4.7, "latitude": 35.3031, "longitude": 75.6373},
+  {"id": "htl_swat_budget", "destination_id": "swat", "name": "Willow River Guest House (Fictional)", "tier": "budget", "price_per_night": 3000, "rating": 3.8, "latitude": 34.7757, "longitude": 72.357},
+  {"id": "htl_swat_standard", "destination_id": "swat", "name": "Emerald Valley Hotel (Fictional)", "tier": "standard", "price_per_night": 7500, "rating": 4.2, "latitude": 34.7687, "longitude": 72.365},
+  {"id": "htl_swat_luxury", "destination_id": "swat", "name": "Swat Skyline Resort (Fictional)", "tier": "luxury", "price_per_night": 18000, "rating": 4.6, "latitude": 34.7777, "longitude": 72.364},
+  {"id": "htl_naran_budget", "destination_id": "naran", "name": "Kunhar Pebble Guest House (Fictional)", "tier": "budget", "price_per_night": 3500, "rating": 3.7, "latitude": 34.913, "longitude": 73.6477},
+  {"id": "htl_naran_standard", "destination_id": "naran", "name": "Pine Meadow Hotel (Fictional)", "tier": "standard", "price_per_night": 9000, "rating": 4.1, "latitude": 34.906, "longitude": 73.6557},
+  {"id": "htl_naran_luxury", "destination_id": "naran", "name": "Alpine Lantern Resort (Fictional)", "tier": "luxury", "price_per_night": 20000, "rating": 4.5, "latitude": 34.915, "longitude": 73.6547},
+  {"id": "htl_murree_budget", "destination_id": "murree", "name": "Misty Lane Guest House (Fictional)", "tier": "budget", "price_per_night": 3500, "rating": 3.7, "latitude": 33.911, "longitude": 73.3913},
+  {"id": "htl_murree_standard", "destination_id": "murree", "name": "Cedar Hill Hotel (Fictional)", "tier": "standard", "price_per_night": 8000, "rating": 4.1, "latitude": 33.904, "longitude": 73.3993},
+  {"id": "htl_murree_luxury", "destination_id": "murree", "name": "Cloudline Grand Resort (Fictional)", "tier": "luxury", "price_per_night": 19000, "rating": 4.6, "latitude": 33.913, "longitude": 73.3983},
+  {"id": "htl_lahore_budget", "destination_id": "lahore", "name": "Old Gate Guest House (Fictional)", "tier": "budget", "price_per_night": 3000, "rating": 3.8, "latitude": 31.5537, "longitude": 74.3406},
+  {"id": "htl_lahore_standard", "destination_id": "lahore", "name": "Garden City Hotel (Fictional)", "tier": "standard", "price_per_night": 8000, "rating": 4.2, "latitude": 31.5467, "longitude": 74.3486},
+  {"id": "htl_lahore_luxury", "destination_id": "lahore", "name": "Ravi Heritage Grand (Fictional)", "tier": "luxury", "price_per_night": 22000, "rating": 4.7, "latitude": 31.5557, "longitude": 74.3476},
+  {"id": "htl_islamabad_budget", "destination_id": "islamabad", "name": "Margalla Nest Guest House (Fictional)", "tier": "budget", "price_per_night": 3500, "rating": 3.9, "latitude": 33.6884, "longitude": 73.0449},
+  {"id": "htl_islamabad_standard", "destination_id": "islamabad", "name": "Blue Sector Hotel (Fictional)", "tier": "standard", "price_per_night": 9000, "rating": 4.2, "latitude": 33.6814, "longitude": 73.0529},
+  {"id": "htl_islamabad_luxury", "destination_id": "islamabad", "name": "Capital Crest Grand (Fictional)", "tier": "luxury", "price_per_night": 25000, "rating": 4.8, "latitude": 33.6904, "longitude": 73.0519}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "low_budget", "label": "Low-budget trip", "start_in_days": 30, "request": {"from": "Islamabad", "to": "Murree", "days": 3, "travelers": 2, "budget": 30000, "style": "budget", "interests": ["nature", "shopping"]}},
+  {"id": "medium_budget", "label": "Medium-budget trip", "start_in_days": 30, "request": {"from": "Lahore", "to": "Hunza", "days": 5, "travelers": 2, "budget": 80000, "style": "balanced", "interests": ["adventure", "nature"]}},
+  {"id": "high_budget", "label": "High-budget trip", "start_in_days": 30, "request": {"from": "Karachi", "to": "Skardu", "days": 6, "travelers": 2, "budget": 450000, "style": "comfort", "interests": ["relaxation", "culture"]}},
+  {"id": "family", "label": "Family trip", "start_in_days": 30, "request": {"from": "Islamabad", "to": "Murree", "days": 3, "travelers": 4, "budget": 60000, "style": "balanced", "interests": ["family", "food"]}},
+  {"id": "adventure", "label": "Adventure trip", "start_in_days": 30, "request": {"from": "Karachi", "to": "Swat", "days": 4, "travelers": 2, "budget": 150000, "style": "balanced", "interests": ["adventure", "nature"]}},
+  {"id": "nature", "label": "Nature trip", "start_in_days": 180, "request": {"from": "Lahore", "to": "Naran", "days": 4, "travelers": 2, "budget": 90000, "style": "balanced", "interests": ["nature", "relaxation"]}}
+]

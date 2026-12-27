@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TripMind AI</title>
+    <meta name="description" content="Five AI agents plan your trip in Pakistan: hotel, transport, daily itinerary, weather and budget." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
+    <script>
+      // Runs before the first paint, so a dark-mode user never sees a white flash.
+      try {
+        const saved = localStorage.getItem('tripmind-theme');
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+      } catch { /* storage is blocked: light mode is used */ }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>TripMind AI needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

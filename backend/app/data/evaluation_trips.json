@@ -1,0 +1,8 @@
+[
+  {"id": "eval_short_lahore", "label": "Shortest supported trip", "start_in_days": 30, "request": {"from": "Islamabad", "to": "Lahore", "days": 2, "travelers": 1, "budget": 25000, "style": "budget", "interests": ["culture", "food"]}},
+  {"id": "eval_long_islamabad", "label": "Longest supported trip", "start_in_days": 30, "request": {"from": "Lahore", "to": "Islamabad", "days": 10, "travelers": 2, "budget": 160000, "style": "balanced", "interests": ["culture", "nature", "shopping"]}},
+  {"id": "eval_large_group", "label": "Largest supported group", "start_in_days": 60, "request": {"from": "Lahore", "to": "Swat", "days": 4, "travelers": 10, "budget": 350000, "style": "balanced", "interests": ["family", "nature"]}},
+  {"id": "eval_tight_hunza", "label": "Tight but possible budget", "start_in_days": 30, "request": {"from": "Lahore", "to": "Hunza", "days": 5, "travelers": 2, "budget": 66000, "style": "comfort", "interests": ["culture", "nature"]}},
+  {"id": "eval_far_skardu", "label": "Long-distance trip", "start_in_days": 30, "request": {"from": "Karachi", "to": "Skardu", "days": 7, "travelers": 3, "budget": 260000, "style": "balanced", "interests": ["nature", "adventure"]}},
+  {"id": "eval_impossible_skardu", "label": "Impossible budget (honest failure expected)", "start_in_days": 30, "request": {"from": "Lahore", "to": "Skardu", "days": 6, "travelers": 2, "budget": 15000, "style": "balanced", "interests": ["nature"]}}
+]
